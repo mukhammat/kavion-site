@@ -126,7 +126,6 @@ section{padding-block:72px}
   </div>
   <div class="box">
     <img src="img/logo.png" alt="KAVION logo" style="width:120px;margin-bottom:12px">
-    <div class="row"><span data-t="ct">Contact</span><b>Dosmukhamed Abdypatakhov<br><small style="color:var(--mute);font-weight:400" data-t="sm">Sales Manager</small></b></div>
     <div class="row"><span data-t="em">Email</span><a href="mailto:dosmukhamed@kavion.sa">dosmukhamed@kavion.sa</a></div>
     <div class="row"><span data-t="co">Company</span><b>KAVION | كافييون</b></div>
     <div class="row"><span data-t="lo">Location</span><b data-t="ks">Kingdom of Saudi Arabia</b></div>
@@ -155,7 +154,7 @@ const T={n1:"المنتجات",n2:"طريقة العمل",n3:"تواصل معن�
  b1:"اطلب عرض سعر",b2:"المنتجات",f1:"سلسلة تبريد",f1s:"شاحنات مبردة حتى مركز التوزيع",f2:"مصنف",f2s:"مفرز حسب الحجم ومعبأ",f3:"عينات",f3s:"لفريق الجودة لديكم",
  ph:"منتجاتنا",pp:"توريد موسمي بالأحجام والتعبئة والكميات التي تحتاجها متاجركم. أرسلوا لنا مواصفاتكم ونجهز لكم عرض السعر.",
  app:"تفاح",uz:"من أوزبكستان",wh:"طريقة العمل",wp:"خطوات بسيطة من مواصفاتكم حتى التسليم في مركز التوزيع.",
- ch:"اطلب عرض سعر",cp:"أرسلوا لنا متطلباتكم وسنرد بعرض سعر:",ct:"للتواصل",sm:"مدير المبيعات",em:"البريد",co:"الشركة",lo:"الموقع",ks:"المملكة العربية السعودية"};
+ ch:"اطلب عرض سعر",cp:"أرسلوا لنا متطلباتكم وسنرد بعرض سعر:",em:"البريد",co:"الشركة",lo:"الموقع",ks:"المملكة العربية السعودية"};
 const E={};document.querySelectorAll('[data-t]').forEach(e=>E[e.dataset.t]=e.textContent);
 const card=(x,ar)=>`<div class="card"><img loading="lazy" src="img/${x[0]}" alt="${ar?x[2]:x[1]}"><div><h4>${ar?x[2]:x[1]}</h4><p>${ar?x[4]:x[3]}</p></div></div>`;
 function draw(ar){
