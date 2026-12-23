@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KAVION — Fresh produce supply in Saudi Arabia</title>
-<meta name="claude:search" content="Company website for KAVION, a fresh produce supplier in Saudi Arabia offering tomatoes and apples to retail chains and wholesalers. Bilingual English and Arabic landing page with a full-width produce photo hero, product cards, supply process steps and contact details, in a bold royal blue brand style.">
-<meta name="description" content="KAVION supplies fresh tomatoes and apples to retail chains and wholesalers across the Kingdom of Saudi Arabia.">
+<title>KAVION — Fresh apples supply in Saudi Arabia</title>
+<meta name="claude:search" content="Company website for KAVION, a fresh produce supplier in Saudi Arabia offering fresh apples to retail chains and wholesalers. Bilingual English and Arabic landing page with a full-width produce photo hero, product cards, supply process steps and contact details, in a bold royal blue brand style.">
+<meta name="description" content="KAVION supplies fresh apples from Uzbekistan to retail chains and wholesalers across the Kingdom of Saudi Arabia.">
 <link rel="icon" href="img/mark.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;800&family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
@@ -58,7 +58,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:68px}
 </style>
 <header class="hero" id="top"><div class="wrap">
   <div>
-    <h1 data-t="h1">Fresh tomatoes and apples for Saudi retail</h1>
+    <h1 data-t="h1">Fresh apples from Uzbekistan for Saudi retail</h1>
     <p data-t="hp">KAVION is a fresh produce supply company registered in the Kingdom of Saudi Arabia. We work directly with growers and packhouses and deliver graded, packed produce to retail chains and wholesalers across the Kingdom.</p>
     <div class="btns"><a class="btn" href="#contact" data-t="b1">Request an offer</a><a class="btn alt" href="#products" data-t="b2">See products</a></div>
     <div class="facts">
@@ -67,7 +67,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:68px}
       <div><b data-t="f3">Samples</b><span data-t="f3s">For your quality team</span></div>
     </div>
   </div>
-  <div class="pic"><img src="img/hero.jpg" alt="Pallets of tomatoes in crates being loaded into a refrigerated truck" data-ta="hpa"></div>
+  <div class="pic"><img src="img/red.jpg" alt="Red Delicious apples hand-packed in a paper-lined crate"></div>
 </div></header>
 
 <style>
@@ -89,7 +89,6 @@ section{padding-block:72px}
 </style>
 <section id="products"><div class="wrap">
   <div class="head"><h2 data-t="ph">Our products</h2><p data-t="pp">Seasonal supply in the sizes, packaging and volumes your stores need. Tell us your specification and we prepare a price offer.</p></div>
-  <div class="cat"><h3><span data-t="tom">Tomatoes</span></h3><div class="grid" id="tom"></div></div>
   <div class="cat"><h3><span data-t="app">Apples</span><span class="tag" data-t="uz">From Uzbekistan</span></h3><div class="grid" id="app"></div></div>
 </div></section>
 
@@ -143,9 +142,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <script>
 {
 const P={
- tom:[["vine.jpg","Tomatoes on the vine","طماطم على العنقود","Greenhouse grown, red, packed in lined crates","مزروعة في البيوت المحمية، حمراء، معبأة في صناديق مبطنة"],
-      ["pink.jpg","Pink tomatoes","طماطم وردية","Premium segment, individually labeled, single layer","فئة ممتازة، ملصق على كل حبة، طبقة واحدة"],
-      ["green.jpg","Round tomatoes","طماطم مستديرة","Red, graded by size","حمراء، مصنفة حسب الحجم"]],
  app:[["red.jpg","Red Delicious","ريد ديليشس","Deep red, hand-packed in paper-lined crates","أحمر داكن، معبأ يدويًا في صناديق مبطنة بالورق"],
       ["redcrate.jpg","Red Delicious, bulk","ريد ديليشس، سائب","Loose in crates for wholesale","سائب في صناديق لتجارة الجملة"],
       ["golden.jpg","Golden apples","تفاح ذهبي","With blush, labeled, single-layer tray pack","مع احمرار خفيف، بملصق، تعبئة صينية بطبقة واحدة"]]};
@@ -154,16 +150,15 @@ const S=[["Your specification","مواصفاتكم","Product, size, packaging an
  ["Samples","العينات","Samples for your quality team","عينات لفريق الجودة لديكم"],
  ["Delivery","التوريد","Refrigerated trucks to your DC","شاحنات مبردة حتى مركز التوزيع"]];
 const A=[["Products and varieties","المنتجات والأصناف"],["Size / caliber","الحجم / المقاس"],["Packaging and kg per box","التعبئة ووزن الصندوق"],["Volume per week","الكمية الأسبوعية"],["Delivery city and target price","مدينة التوريد والسعر المستهدف"]];
-const T={n1:"المنتجات",n2:"طريقة العمل",n3:"تواصل معنا",h1:"طماطم وتفاح طازج لأسواق التجزئة في المملكة",
+const T={n1:"المنتجات",n2:"طريقة العمل",n3:"تواصل معنا",h1:"تفاح طازج من أوزبكستان لأسواق التجزئة في المملكة",
  hp:"كافييون شركة توريد خضار وفواكه طازجة مسجلة في المملكة العربية السعودية. نعمل مباشرة مع المزارعين ومحطات التعبئة، ونورد منتجات مصنفة ومعبأة لسلاسل التجزئة وتجار الجملة في جميع أنحاء المملكة.",
  b1:"اطلب عرض سعر",b2:"المنتجات",f1:"سلسلة تبريد",f1s:"شاحنات مبردة حتى مركز التوزيع",f2:"مصنف",f2s:"مفرز حسب الحجم ومعبأ",f3:"عينات",f3s:"لفريق الجودة لديكم",
  ph:"منتجاتنا",pp:"توريد موسمي بالأحجام والتعبئة والكميات التي تحتاجها متاجركم. أرسلوا لنا مواصفاتكم ونجهز لكم عرض السعر.",
- tom:"طماطم",app:"تفاح",uz:"من أوزبكستان",wh:"طريقة العمل",wp:"خطوات بسيطة من مواصفاتكم حتى التسليم في مركز التوزيع.",
+ app:"تفاح",uz:"من أوزبكستان",wh:"طريقة العمل",wp:"خطوات بسيطة من مواصفاتكم حتى التسليم في مركز التوزيع.",
  ch:"اطلب عرض سعر",cp:"أرسلوا لنا متطلباتكم وسنرد بعرض سعر:",em:"البريد",co:"الشركة",lo:"الموقع",ks:"المملكة العربية السعودية"};
 const E={};document.querySelectorAll('[data-t]').forEach(e=>E[e.dataset.t]=e.textContent);
 const card=(x,ar)=>`<div class="card"><img loading="lazy" src="img/${x[0]}" alt="${ar?x[2]:x[1]}"><div><h4>${ar?x[2]:x[1]}</h4><p>${ar?x[4]:x[3]}</p></div></div>`;
 function draw(ar){
- document.getElementById('tom').innerHTML=P.tom.map(x=>card(x,ar)).join('');
  document.getElementById('app').innerHTML=P.app.map(x=>card(x,ar)).join('');
  document.getElementById('steps').innerHTML=S.map(s=>`<div class="step"><h4>${ar?s[1]:s[0]}</h4><p>${ar?s[3]:s[2]}</p></div>`).join('');
  document.getElementById('ask').innerHTML=A.map(a=>`<li>${ar?a[1]:a[0]}</li>`).join('');
