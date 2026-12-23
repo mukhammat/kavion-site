@@ -59,7 +59,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:68px}
   <div>
     <h1 data-t="h1">Fresh apples from Uzbekistan for Saudi retail</h1>
     <p data-t="hp">KAVION is a fresh produce supply company registered in the Kingdom of Saudi Arabia. We work directly with growers and packhouses and deliver graded, packed produce to retail chains and wholesalers across the Kingdom.</p>
-    <div class="btns"><a class="btn" href="#contact" data-t="b1">Request an offer</a><a class="btn alt" href="#products" data-t="b2">See products</a></div>
+    <div class="btns"><a class="btn" href="#contact" data-t="b1">Request an offer</a><a class="btn alt" href="https://wa.me/966543845542" target="_blank" rel="noopener" data-t="b3">WhatsApp</a></div>
     <div class="facts">
       <div><b data-t="f1">Cold chain</b><span data-t="f1s">Refrigerated trucks to your DC</span></div>
       <div><b data-t="f2">Graded</b><span data-t="f2s">Sorted by size and packed</span></div>
@@ -126,11 +126,18 @@ section{padding-block:72px}
   </div>
   <div class="box">
     <img src="img/logo.png" alt="KAVION logo" style="width:120px;margin-bottom:12px">
+    <div class="row"><span>WhatsApp</span><a href="https://wa.me/966543845542" target="_blank" rel="noopener" dir="ltr">+966 54 384 5542</a></div>
     <div class="row"><span data-t="em">Email</span><a href="mailto:sales@kavion.sa">sales@kavion.sa</a></div>
     <div class="row"><span data-t="co">Company</span><b>KAVION | كافييون</b></div>
     <div class="row"><span data-t="lo">Location</span><b data-t="ks">Kingdom of Saudi Arabia</b></div>
   </div>
 </div></section>
+
+<style>
+.wa{position:fixed;inset-inline-end:18px;bottom:18px;z-index:9;display:flex;align-items:center;gap:8px;background:#25D366;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:0 18px;min-height:52px;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.wa svg{width:24px;height:24px}
+</style>
+<a class="wa" href="https://wa.me/966543845542" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span data-t="b3">WhatsApp</span></a>
 
 <style>
 footer{background:var(--deep);color:#B9C6F5;padding-block:26px;font-size:14px}
@@ -151,7 +158,7 @@ const S=[["Your specification","مواصفاتكم","Product, size, packaging an
 const A=[["Products and varieties","المنتجات والأصناف"],["Size / caliber","الحجم / المقاس"],["Packaging and kg per box","التعبئة ووزن الصندوق"],["Volume per week","الكمية الأسبوعية"],["Delivery city and target price","مدينة التوريد والسعر المستهدف"]];
 const T={n1:"المنتجات",n2:"طريقة العمل",n3:"تواصل معنا",h1:"تفاح طازج من أوزبكستان لأسواق التجزئة في المملكة",
  hp:"كافييون شركة توريد خضار وفواكه طازجة مسجلة في المملكة العربية السعودية. نعمل مباشرة مع المزارعين ومحطات التعبئة، ونورد منتجات مصنفة ومعبأة لسلاسل التجزئة وتجار الجملة في جميع أنحاء المملكة.",
- b1:"اطلب عرض سعر",b2:"المنتجات",f1:"سلسلة تبريد",f1s:"شاحنات مبردة حتى مركز التوزيع",f2:"مصنف",f2s:"مفرز حسب الحجم ومعبأ",f3:"عينات",f3s:"لفريق الجودة لديكم",
+ b1:"اطلب عرض سعر",b2:"المنتجات",b3:"واتساب",f1:"سلسلة تبريد",f1s:"شاحنات مبردة حتى مركز التوزيع",f2:"مصنف",f2s:"مفرز حسب الحجم ومعبأ",f3:"عينات",f3s:"لفريق الجودة لديكم",
  ph:"منتجاتنا",pp:"توريد موسمي بالأحجام والتعبئة والكميات التي تحتاجها متاجركم. أرسلوا لنا مواصفاتكم ونجهز لكم عرض السعر.",
  app:"تفاح",uz:"من أوزبكستان",wh:"طريقة العمل",wp:"خطوات بسيطة من مواصفاتكم حتى التسليم في مركز التوزيع.",
  ch:"اطلب عرض سعر",cp:"أرسلوا لنا متطلباتكم وسنرد بعرض سعر:",em:"البريد",co:"الشركة",lo:"الموقع",ks:"المملكة العربية السعودية"};
